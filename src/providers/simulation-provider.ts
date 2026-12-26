@@ -214,7 +214,7 @@ export abstract class Simulator {
           universalRouterApproved,
           expirationValid,
         },
-        `Simulating on UR, Permit2 approved: ${permit2Approved}, UR approved: ${universalRouterApproved}, Expiraton valid: ${expirationValid}.`
+        `Simulating on UR, Permit2 approved: ${permit2Approved}, UR approved: ${universalRouterApproved}, Expiration valid: ${expirationValid}.`
       );
       return permit2Approved && universalRouterApproved && expirationValid;
     } else if (swapOptions.type == SwapType.SWAP_ROUTER_02) {

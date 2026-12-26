@@ -59,7 +59,7 @@ export class URISubgraphProvider<
         const { data: poolsBuffer, status } = response;
 
         if (status != 200) {
-          log.error({ response }, `Unabled to get pools from ${this.uri}.`);
+          log.error({ response }, `Unable to get pools from ${this.uri}.`);
 
           throw new Error(`Unable to get pools from ${this.uri}`);
         }
