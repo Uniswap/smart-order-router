@@ -117,7 +117,7 @@ export class CachingTokenListProvider
     if (status != 200) {
       log.error(
         { response },
-        `Unabled to get token list from ${tokenListURI}.`
+        `Unable to get token list from ${tokenListURI}.`
       );
 
       throw new Error(`Unable to get token list from ${tokenListURI}`);

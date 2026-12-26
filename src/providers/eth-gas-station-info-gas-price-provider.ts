@@ -42,7 +42,7 @@ export class ETHGasStationInfoProvider extends IGasPriceProvider {
     const { data: gasPriceResponse, status } = response;
 
     if (status != 200) {
-      log.error({ response }, `Unabled to get gas price from ${this.url}.`);
+      log.error({ response }, `Unable to get gas price from ${this.url}.`);
 
       throw new Error(`Unable to get gas price from ${this.url}`);
     }
